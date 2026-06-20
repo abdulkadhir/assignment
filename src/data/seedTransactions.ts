@@ -1,0 +1,68 @@
+import type { Transaction } from "../features/transactions/types";
+
+export const seedTransactions: Transaction[] = [
+  {
+    id: "001",
+    title: "Salary",
+    amount: 78000,
+    category: "Salary",
+    type: "income",
+    date: "2026-06-01",
+  },
+  {
+    id: "002",
+    title: "Apartment rent",
+    amount: 22000,
+    category: "Housing",
+    type: "expense",
+    date: "2026-06-03",
+  },
+  {
+    id: "003",
+    title: "Groceries",
+    amount: 4850,
+    category: "Food",
+    type: "expense",
+    date: "2026-06-05",
+  },
+  {
+    id: "004",
+    title: "Freelance landing page",
+    amount: 18000,
+    category: "Freelance",
+    type: "income",
+    date: "2026-05-21",
+  },
+  {
+    id: "005",
+    title: "Metro card recharge",
+    amount: 1200,
+    category: "Transport",
+    type: "expense",
+    date: "2026-05-17",
+  },
+  {
+    id: "006",
+    title: "Internet bill",
+    amount: 1499,
+    category: "Utilities",
+    type: "expense",
+    date: "2026-04-28",
+  },
+  {
+    id: "007",
+    title: "Movie",
+    amount: 2200,
+    category: "Entertainment",
+    type: "expense",
+    date: "2026-04-10",
+  },
+  {
+    id: "008",
+    title: "Dinner with friends",
+    amount: 3100,
+    category: "Entertainment",
+    type: "expense",
+    date: "2026-06-09",
+  },
+];
